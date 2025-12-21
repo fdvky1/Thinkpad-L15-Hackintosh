@@ -11,9 +11,11 @@
 | **Ethernet Card**     | RTL811                  |
 | **Wifi/BT Card**      | Intel AX200             |
 | **OpenCore Version**  | 1.0.6                   |
-| **Device**            | Thinkpad T14 Gen 1 AMD  |
+| **Device**            | Thinkpad L15 Gen 1 AMD  |
+
 
 ## Only tested with MacOS Sequoia
+![Fastfetch](./.docs/screenshoots/Screenshot%202025-12-21%20at%2020.33.00.png "a title")
 
 <details>
 <summary>✅ What's Working</summary>

@@ -2,3 +2,6 @@
 !EFI
 !EFI/**
 !.gitignore
+!.docs
+!.docs/**
+!README.md
